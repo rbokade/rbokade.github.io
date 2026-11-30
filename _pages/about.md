@@ -7,4 +7,4 @@ redirect_from:
   - /about.html
 ---
 
-I'm a PhD graduate in Industrial Engineering with a focus on application of machine learning and multi-agent systems. My work applies these tools to solve real-world problems in transportation, manufacturing, and environmental research. I enjoy building practical solutions that use data and algorithms to improve how systems work. I’ll be available for full-time opportunities starting June 16, 2025.
+Applied AI/ML researcher developing and evaluating computer vision and anomaly detection solutions for manufacturing quality inspection, with experience in experimental validation, data pipelines, cross-functional engineering, and advancing prototypes toward manufacturing readiness. Experienced in translating industrial needs into research programs, designing end-to-end technical solutions, and advancing prototypes toward manufacturing readiness in cross-disciplinary teams. Published more than five peer reviewed papers spanning manufacturing, transportation, and climate science.
